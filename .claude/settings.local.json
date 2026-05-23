@@ -1,0 +1,26 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(cp -r /Users/thomasreilly/projects/fantastic/resource/css /Users/thomasreilly/projects/fantastic/hugo/static/resource/css)",
+      "Bash(cp -r /Users/thomasreilly/projects/fantastic/resource/jpg /Users/thomasreilly/projects/fantastic/hugo/static/resource/jpg)",
+      "Bash(cp -r /Users/thomasreilly/projects/fantastic/resource/png /Users/thomasreilly/projects/fantastic/hugo/static/resource/png)",
+      "Bash(cp -r /Users/thomasreilly/projects/fantastic/resource/gif /Users/thomasreilly/projects/fantastic/hugo/static/resource/gif)",
+      "Bash(cp -r /Users/thomasreilly/projects/fantastic/gallery /Users/thomasreilly/projects/fantastic/hugo/static/gallery)",
+      "Bash(cp -r \"/Users/thomasreilly/projects/fantastic/resource/css\" /Users/thomasreilly/projects/fantastic/hugo/static/resource/)",
+      "Bash(cp -r \"/Users/thomasreilly/projects/fantastic/resource/jpg\" /Users/thomasreilly/projects/fantastic/hugo/static/resource/)",
+      "Bash(cp -r \"/Users/thomasreilly/projects/fantastic/resource/png\" /Users/thomasreilly/projects/fantastic/hugo/static/resource/)",
+      "Bash(cp -r \"/Users/thomasreilly/projects/fantastic/resource/gif\" /Users/thomasreilly/projects/fantastic/hugo/static/resource/)",
+      "Bash(cp -r \"/Users/thomasreilly/projects/fantastic/gallery\" /Users/thomasreilly/projects/fantastic/hugo/static/)",
+      "Bash(grep -E \"\\(product-specs|product-image|aka|AU\\\\$|Director|Cast\\)\" public/movies/star-wars-iv/index.html)",
+      "Bash(hugo server *)",
+      "Bash(curl -s http://localhost:1313/)",
+      "Bash(curl -s http://localhost:1313/movies/)",
+      "Bash(curl -s http://localhost:1313/movies/star-wars-iv/)",
+      "Bash(grep -E \"AU\\\\$|Director|Distributor|Region|Encoding\")",
+      "Bash(curl -s http://localhost:1313/faq/)",
+      "Bash(git init *)",
+      "Bash(git add *)",
+      "Bash(git commit -m 'Initial commit: Fantastic Worlds PHP/MySQL movie catalog *)"
+    ]
+  }
+}

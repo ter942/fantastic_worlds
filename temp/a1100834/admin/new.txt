@@ -1,0 +1,79 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN"
+"http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+
+<html xmlns="http://www.w3.org/1999/xhtml">
+
+<head>
+
+<script type="text/javascript" src="validate.js"></script>
+<link rel="stylesheet" href="styles.css" />
+<link type="text/css" rel="stylesheet" href="../main.css" />
+<title>Sci-fi Central - New User</title>
+
+</head>
+
+<body>
+<table>
+<tr class="headerContent">
+<td   rowspan="2" colspan="3"><a href="../index.html"><img class="image" alt="banner" src="../img/banner.jpg" width="260 px" height="66 px" /></a></td><td><em>Doctor: i'm a doctor not a..</em></td><td colspan="3"></td>
+</tr>
+<tr class="headerContent">
+<td>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</td><td><a href="map.html">Site Map</a></td><td colspan="3"><form action="#"> <label for="search">Search</label><input id="search" name="search" type="text"/><input type="submit" value="Search"/></form></td>
+</tr>
+
+<tr class="headerContent" style="background-image: url('../img/menuGradiant.jpg'); border-top:3px solid #000000;">
+<td>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</td>	
+<td class="mnuItem"><a href="../index.html">Home</a></td>  
+<td class="mnuItem"><a href="../about.html">About Us</a></td>  
+<td class="mnuItem"><a href="../staff.html">Staff</a></td>  
+<td class="mnuItem"><a href="../shop.html">Shop</a></td>  
+<td class="mnuItem"><a href="../contact.html">Contact us</a></td>
+<td>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</td>
+</tr>
+</table>
+<div id="bodyContent">
+
+<h1 style="border-bottom:3px black solid;">Create New User <br/>(to be implemented)</h1>
+
+
+<form id="new_form" action="#" onsubmit = "validate()" >
+<table style="height:200px;">
+
+<tr style="width:50px;">
+<td><label id="luname" for="uname">User Name</label></td><td><input id="uname" name="uname" type="text"/></td>
+</tr>
+
+<tr>
+<td><label id="lemail" for="email">Email</label></td><td><input id="email" name="email" type="text"/></td>
+</tr>
+
+<tr>
+<td><label id="lpasswd" for="passwd">Password</label></td><td><input id="passwd" name="passwd" type="password"/></td>
+</tr>
+
+<tr>
+<td><label id="lsecondPasswd" for="secondPasswd">Verify Password</label></td><td><input id="secondPasswd" name="secondPasswd" type="password"/></td>
+</tr>
+<tr>
+<td></td><td><input type="submit" value="Sign Up" /></td>
+</tr>
+<tr>
+<td></td><td><a class="button" href="login.html">If you already have an account please log in</a></td>
+</tr>
+<tr>
+<td></td><td><textarea id="errorbox" rows="3" cols="30" onfocus="this.blur" ></textarea></td>
+</tr>
+
+</table>
+</form>
+</div>
+<script type="text/javascript">
+<!--
+//document.getElementById('new_form').
+-->
+</script>
+
+
+</body>
+
+</html>

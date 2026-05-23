@@ -1,0 +1,25 @@
+body {margin-left:5%; margin-right:0%;}
+.image {border: 1px solid black; }
+table{
+border: 1px solid black;
+border-collapse: collapse ;
+}
+table { width: 90%; }
+.mnuItem {
+text-align: center;
+font-family:Arial, Verdana;
+font-weight:bold;
+}
+.headerContent {background-color:#94a4b4;}
+.mnuItem a {
+text-decoration: none;
+color:#ffd942;
+}
+.button {
+border: 1px solid black;
+padding: 5px;
+margin-bottom:10px;
+background-color:#BDB76B;
+text-decoration: none;
+font-family:sans-serif;
+}

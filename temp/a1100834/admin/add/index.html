@@ -1,0 +1,62 @@
+<?php session_start(); ?>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN"
+"http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+
+<html xmlns="http://www.w3.org/1999/xhtml">
+
+<head>
+
+<link type="text/css" rel="stylesheet" href="../main.css" />
+<script type="text/javascript"></script>
+
+
+<title>Sci-fi Central - Add Product</title>
+
+</head>
+
+<body>
+
+
+<div id="bodyContent">
+
+<h1 style="border-bottom:3px black solid;">Add a new product</h1>
+
+
+<form action="add.php" method="post" onsubmit="">
+<table style="height:200px;">
+<tr><td><a href="../">&lt;&lt; Return to admin page</a></td></tr>
+<tr style="width:50px;">
+<td><label for="pname">Name of product</label></td><td><input id="pname" name="uname" type="text"/></td>
+</tr>
+
+<tr>
+<td><label for="description">Description</label></td><td><textarea id="description" name="description" ></textarea></td>
+</tr>
+
+<tr>
+<td><label for="cast">Cast</label></td><td><textarea id="cast" name="cast" ></textarea></td>
+</tr>
+<tr>
+<td><label for="rating">Rating</label></td>
+<td><select id="rating" name="rating" >
+	<option>g</option>
+	<option>pg</option>
+	<option>m</option>
+	<option>ma</option>
+	<option>r</option>
+</select></td>
+</tr>
+<tr>
+<td></td><td><input type="submit" value="Submit" /></td>
+</tr>
+
+</table>
+</form>
+<p><a href="../">&lt;&lt; Return to admin page</a></p>
+
+</div>
+
+
+</body>
+
+</html>

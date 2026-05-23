@@ -1,0 +1,12 @@
+<!ELEMENT catalog (product+)>
+<!ELEMENT product (name,price,description,catagory,product_manager)>
+<!ELEMENT name (#PCDATA)>
+<!ELEMENT price (#PCDATA)>
+<!ELEMENT description (#PCDATA)>
+<!ELEMENT catagory (#PCDATA)>
+<!ELEMENT product_manager (fname,lname,contact_details)>
+<!ELEMENT fname (#PCDATA)>
+<!ELEMENT lname (#PCDATA)>
+<!ELEMENT contact_details (phone,email)>
+<!ELEMENT phone (#PCDATA)>
+<!ELEMENT email (#PCDATA)>

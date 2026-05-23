@@ -1,0 +1,80 @@
+<?xml version="1.0"?>
+<!DOCTYPE catalog SYSTEM "main.dtd"[
+<!ENTITY dollar "$">
+<!ENTITY nbsp " " >
+]>
+
+<?xml-stylesheet type="text/xsl" href="style.xsl"?>
+<catalog>
+	<product>
+		<name>Star Trek: 4</name>
+		<price>&dollar;20.95</price>
+		<description>It's the 23rd century, and a mysterious alien power is threatening Earth by evaporating the oceans and destroying the atmosphere. In a frantic attempt to save mankind, Kirk and his crew must travel back in time to save the Earth and its people from total destruction. </description>
+		<catagory>DVD</catagory>
+		<product_manager>
+			<fname>Thomas</fname>
+			<lname>Reilly</lname>
+			<contact_details>
+				<phone>45441465</phone>
+				<email>treilly@sfcentral.com</email>
+			</contact_details>
+		</product_manager>
+	</product>
+
+	<product>
+		<name>Star Trek II: The Wrath of Khan</name>
+		<price>&dollar;9.95</price>
+		<description>Admiral Kirk's midlife crisis is interrupted by the return of an old enemy looking for revenge and a potentially destructive device.  </description>
+		<catagory>DVD</catagory>
+		<product_manager>
+			<fname>Jane</fname>
+			<lname>Doe</lname>
+			<contact_details>
+				<phone>14578965</phone>
+				<email>jdoe@sfcentral.com</email>
+			</contact_details>
+		</product_manager>
+	</product>
+	<product>
+		<name>Star Wars IV: A New Hope</name>
+		<price>&dollar;20.92</price>
+		<description>Part IV in a George Lucas epic, Star Wars: A New Hope opens with a rebel ship being boarded by the tyrannical Darth Vader. The plot then follows the life of a simple farmboy, Luke Skywalker, as he and his newly met allies (Han Solo, Chewbacca, Ben Kenobi, C-3PO, R2-D2) attempt to rescue a rebel leader, Princess Leia, from the clutches of the Empire. The conclusion is culminated as the Rebels, including Skywalker and flying ace Wedge Antilles make an attack on the Empires most powerful and ominous weapon, the Death Star. </description>
+		<catagory>DVD</catagory>
+		<product_manager>
+			<fname>Thomas</fname>
+			<lname>Reilly</lname>
+			<contact_details>
+				<phone>45441465</phone>
+				<email>treilly@sfcentral.com</email>
+			</contact_details>
+		</product_manager>
+	</product>
+	<product>
+		<name>Daleks' Invasion Earth: 2150 A.D.</name>
+		<price>&dollar;14.98</price>
+		<description>The time-travelling Dr. Who (Peter Cushing) is back, this time joining with a small band of human freedom fighters on a 22nd-century Earth to free the planet from the grasp of the Daleks. </description>
+		<catagory>DVD</catagory>
+		<product_manager>
+			<fname>Thomas</fname>
+			<lname>Reilly</lname>
+			<contact_details>
+				<phone>45441465</phone>
+				<email>treilly@sfcentral.com</email>
+			</contact_details>
+		</product_manager>
+	</product>
+		<product>
+		<name>Colonial Viper Mk II</name>
+		<price>&dollar;45.00</price>
+		<description>Based on the Battlestar Galactica sci-fi TV series, this 1:32 scale Viper MKII Model Kit includes a pilot figure, landing gear, and base.  </description>
+		<catagory>Model Kit</catagory>
+		<product_manager>
+			<fname>John</fname>
+			<lname>Smith</lname>
+			<contact_details>
+				<phone>54789875</phone>
+				<email>jsmith@sfcentral.com</email>
+			</contact_details>
+		</product_manager>
+	</product>
+</catalog>
