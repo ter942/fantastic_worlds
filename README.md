@@ -1,5 +1,18 @@
 # Fantastic Worlds
 
+> ## ⚠️ DO NOT RUN THIS CODE ⚠️
+>
+> **This repository is for archival purposes only.**
+>
+> This codebase contains:
+> - **Critical security vulnerabilities** — raw `$_GET` values concatenated directly into SQL queries (SQL injection), no input sanitisation, no CSRF protection
+> - **Obsolete and removed PHP functions** — relies on the `mysql_*` extension, which was deprecated in PHP 5.5 and **removed entirely in PHP 7.0**; this code will not run on any supported version of PHP
+> - **Spaghetti code** — mixed DB APIs (`mysql_*` and `mysqli_*` used in the same project), hardcoded credentials, hardcoded URLs to dead domains, and `allow_url_include` required to be enabled (a known security risk)
+>
+> **Do not deploy this to any server, public or private.** It exists solely as a historical record of a student TAFE assignment.
+
+---
+
 A PHP/MySQL website cataloguing classic sci-fi and horror films from the 1950s–80s, originally built as a TAFE assignment. The site lets visitors browse a movie catalogue, view individual film details, and (in theory) add items to a shopping cart.
 
 ## Features
